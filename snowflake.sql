@@ -1,4 +1,4 @@
--- Create a new database 
+--Create a new database 
 CREATE DATABASE DE_PROJECT;
 
 -- Switch to the newly created database
